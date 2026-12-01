@@ -1,3 +1,5 @@
+export type SortMethod = "default" | "a-z" | "price-asc" | "price-desc";
+
 export type City = {
   id: number;
   name: string;
