@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "name": "Kraków",
+    "slug": "krakow",
+    "country": "Polska",
+    "continent": "Europa",
+    "dailyCostPln": 300,
+    "description": "Spacer po Rynku Głównym warto połączyć ze zwiedzaniem Wawelu i wizytą na Kazimierzu."
+  },
+  {
+    "id": 2,
+    "name": "Barcelona",
+    "slug": "barcelona",
+    "country": "Hiszpania",
+    "continent": "Europa",
+    "dailyCostPln": 550,
+    "description": "W Barcelonie można zobaczyć Sagradę Famílię i Park Güell, a dzień zakończyć na plaży Barceloneta."
+  },
+  {
+    "id": 3,
+    "name": "Rzym",
+    "slug": "rzym",
+    "country": "Włochy",
+    "continent": "Europa",
+    "dailyCostPln": 520,
+    "description": "Koloseum i Forum Romanum pozwalają poznać historię miasta, a w dzielnicy Trastevere warto zatrzymać się na kolację."
+  },
+  {
+    "id": 4,
+    "name": "Lizbona",
+    "slug": "lizbona",
+    "country": "Portugalia",
+    "continent": "Europa",
+    "dailyCostPln": 440,
+    "description": "Warto przejechać się tramwajem po Alfamie i odwiedzić klasztor Hieronimitów w dzielnicy Belém."
+  },
+  {
+    "id": 5,
+    "name": "Praga",
+    "slug": "praga",
+    "country": "Czechy",
+    "continent": "Europa",
+    "dailyCostPln": 360,
+    "description": "Most Karola łączy Stare Miasto z Malą Straną, skąd można dojść na zamek na Hradczanach."
+  },
+  {
+    "id": 6,
+    "name": "Kioto",
+    "slug": "kioto",
+    "country": "Japonia",
+    "continent": "Azja",
+    "dailyCostPln": 480,
+    "description": "W Kioto warto przejść pod bramami torii w Fushimi Inari i odwiedzić bambusowy las w Arashiyamie."
+  },
+  {
+    "id": 7,
+    "name": "Bangkok",
+    "slug": "bangkok",
+    "country": "Tajlandia",
+    "continent": "Azja",
+    "dailyCostPln": 260,
+    "description": "Wielki Pałac i świątynię Wat Pho można zobaczyć podczas jednego spaceru, a wieczorem spróbować ulicznych potraw w Chinatown."
+  },
+  {
+    "id": 8,
+    "name": "Seul",
+    "slug": "seul",
+    "country": "Korea Południowa",
+    "continent": "Azja",
+    "dailyCostPln": 430,
+    "description": "Pałac Gyeongbokgung i tradycyjne domy w Bukchon pokazują historyczne oblicze Seulu."
+  },
+  {
+    "id": 9,
+    "name": "Singapur",
+    "slug": "singapur",
+    "country": "Singapur",
+    "continent": "Azja",
+    "dailyCostPln": 650,
+    "description": "Warto przejść się wokół Marina Bay, odwiedzić Gardens by the Bay i zjeść obiad w jednym z centrów gastronomicznych typu hawker centre."
+  },
+  {
+    "id": 10,
+    "name": "Hanoi",
+    "slug": "hanoi",
+    "country": "Wietnam",
+    "continent": "Azja",
+    "dailyCostPln": 210,
+    "description": "Po spacerze po starej dzielnicy warto odpocząć nad jeziorem Hoàn Kiếm i obejrzeć spektakl teatru lalek na wodzie."
+  },
+  {
+    "id": 11,
+    "name": "Marrakesz",
+    "slug": "marrakesz",
+    "country": "Maroko",
+    "continent": "Afryka",
+    "dailyCostPln": 310,
+    "description": "Stragany na placu Dżamaa al-Fina ożywają wieczorem. W ciągu dnia warto zwiedzić pałac Bahia i ogród Majorelle."
+  },
+  {
+    "id": 12,
+    "name": "Kapsztad",
+    "slug": "kapsztad",
+    "country": "Republika Południowej Afryki",
+    "continent": "Afryka",
+    "dailyCostPln": 380,
+    "description": "Z Góry Stołowej rozciąga się widok na miasto i ocean, a w dzielnicy Bo-Kaap można zobaczyć kolorowe domy."
+  },
+  {
+    "id": 13,
+    "name": "Kair",
+    "slug": "kair",
+    "country": "Egipt",
+    "continent": "Afryka",
+    "dailyCostPln": 250,
+    "description": "W centrum Kairu warto odwiedzić bazar Chan al-Chalili. Piramidy w pobliskiej Gizie nadają się na osobną wycieczkę."
+  },
+  {
+    "id": 14,
+    "name": "Nowy Jork",
+    "slug": "new-york",
+    "country": "Stany Zjednoczone",
+    "continent": "Ameryka Północna",
+    "dailyCostPln": 950,
+    "description": "Central Park, Metropolitan Museum of Art i spacer przez Most Brookliński to trzy sposoby na poznanie miasta."
+  },
+  {
+    "id": 15,
+    "name": "Meksyk",
+    "slug": "meksyk",
+    "country": "Meksyk",
+    "continent": "Ameryka Północna",
+    "dailyCostPln": 350,
+    "description": "Warto zobaczyć plac Zócalo i ruiny Templo Mayor oraz zaplanować wizytę w Narodowym Muzeum Antropologii."
+  },
+  {
+    "id": 16,
+    "name": "Montreal",
+    "slug": "montreal",
+    "country": "Kanada",
+    "continent": "Ameryka Północna",
+    "dailyCostPln": 580,
+    "description": "Brukowane ulice Starego Montrealu prowadzą do bazyliki Notre-Dame, a z parku na Mont Royal widać panoramę miasta."
+  },
+  {
+    "id": 17,
+    "name": "Buenos Aires",
+    "slug": "buenos-aires",
+    "country": "Argentyna",
+    "continent": "Ameryka Południowa",
+    "dailyCostPln": 320,
+    "description": "W dzielnicy La Boca warto przejść się ulicą Caminito, a wieczorem obejrzeć pokaz tanga w San Telmo."
+  },
+  {
+    "id": 18,
+    "name": "Rio de Janeiro",
+    "slug": "rio-de-janeiro",
+    "country": "Brazylia",
+    "continent": "Ameryka Południowa",
+    "dailyCostPln": 370,
+    "description": "Z Góry Cukrowej i wzgórza Corcovado widać zatokę i miejskie plaże, w tym słynną Copacabanę."
+  },
+  {
+    "id": 19,
+    "name": "Lima",
+    "slug": "lima",
+    "country": "Peru",
+    "continent": "Ameryka Południowa",
+    "dailyCostPln": 300,
+    "description": "Po zwiedzeniu historycznego centrum warto wybrać się na spacer po klifach Miraflores i spróbować ceviche."
+  },
+  {
+    "id": 20,
+    "name": "Sydney",
+    "slug": "sydney",
+    "country": "Australia",
+    "continent": "Australia i Oceania",
+    "dailyCostPln": 690,
+    "description": "Sydney Opera House i Harbour Bridge można podziwiać z nabrzeża, a nad oceanem warto przejść trasę z Bondi do Coogee."
+  }
+]
