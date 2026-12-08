@@ -1,26 +1,101 @@
-@import "tailwindcss";
+* {
+  box-sizing: border-box;
+}
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  color-scheme: dark;
+  --night: #040a16;
+  --forest: #07130f;
+  --deep-teal: #0e272b;
+  --indigo: #0b0c42;
+  --green: #0f8241;
+  --emerald: #45fb8c;
+  --lime: #97ef67;
+  --pale-lime: #f0fdb5;
+  --sage: #b0e87d;
+  --gold: #d7a56a;
+  --burgundy: #43001a;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--night);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 86% 0%, var(--green) 0%, transparent 42%),
+    radial-gradient(ellipse at 0% 40%, var(--indigo) 0%, transparent 55%),
+    linear-gradient(165deg, var(--forest), var(--deep-teal) 55%, var(--night));
+  color: var(--pale-lime);
+}
+
+.navigation {
+  border-bottom: 1px solid var(--green);
+  background: linear-gradient(100deg, var(--night), var(--deep-teal));
+}
+
+.navigation-links,
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.navigation-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  padding: 12px 24px;
+}
+
+.navigation a {
+  display: block;
+  padding: 8px 0;
+  color: var(--lime);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.navigation a:hover {
+  color: var(--emerald);
+  text-decoration: underline;
+}
+
+.navigation a:focus-visible {
+  outline: 2px solid var(--lime);
+  outline-offset: 4px;
+}
+
+.container {
+  padding: 48px 24px 80px;
+}
+
+.container > header {
+  margin-bottom: 36px;
+}
+
+.container h1 {
+  margin: 0 0 8px;
+  color: var(--pale-lime);
+  font-size: 42px;
+  letter-spacing: -1.5px;
+}
+
+.container > header p {
+  margin: 0;
+  color: var(--sage);
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+@media (max-width: 520px) {
+  .container {
+    padding: 24px 16px 48px;
+  }
+
+  .navigation-links {
+    padding-inline: 16px;
+  }
 }
